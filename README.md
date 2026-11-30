@@ -7,6 +7,6 @@ A Python program that manages a class list using lists and strings.
 | Student | Function |
 |---------|----------|
 | Reem | count_names |
-| Student 2 | search_name |
+| Norah | search_name |
 | Student 3 | sort_names |
 | Mellaf | to_upper |
