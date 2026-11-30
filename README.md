@@ -8,5 +8,5 @@ A Python program that manages a class list using lists and strings.
 |---------|----------|
 | Reem | count_names |
 | Norah | search_name |
-| Student 3 | sort_names |
+| Maria | sort_names |
 | Mellaf | to_upper |
