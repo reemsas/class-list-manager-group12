@@ -22,7 +22,6 @@ def main():
     print("Class list:", names)
     print("Number of names:", count_names(names))
     print("Search 'Lama':", search_name(names, "Lama"))
-    print("Search 'Nawal':", search_name(names, "Nawal"))
-
+   
 
 main()
